@@ -202,6 +202,7 @@ Here's a detailed look at notable alternatives:
 *   **Editor Integration:** Tightly integrated into JetBrains IDEs (IntelliJ IDEA, PyCharm, WebStorm, GoLand, Rider, etc.).
 *   **Pricing Model:** Paid subscription add-on to a JetBrains IDE license.
 *   **Why it's an Alternative:** For developers already invested in the JetBrains ecosystem, this offers AI capabilities similar to Cursor but directly within their preferred, powerful IDE environment, potentially offering smoother integration than third-party plugins.
+* **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default.
 
 ---
 
